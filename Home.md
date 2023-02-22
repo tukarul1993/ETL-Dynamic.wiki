@@ -1,0 +1,1 @@
+In a folder there are multiple files (csv, txt, excel). Destination table name is in file Name (ex."Tbl_Employee_20220202.csv") Load them in respective tables. -->https://github.com/tukarul1993/ETL-Dynamic
